@@ -18,7 +18,7 @@ A hardware-level implementation and RTL verification of a **4-bit Arithmetic Log
 
 ### Finished PCB
 ![Finished PCB](images/ALU_4bit_1.png)
-*Figure 3: Finished PCB*
+*Figure 3: Finished PCB (0111+1111=10110)*
 
 ---
 
